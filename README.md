@@ -3,11 +3,11 @@
 
 # TurkAnimeTV Arşiv
 
-**turkanime.tv 19 Eylül 2026'da bir gece ansızın kapandı ve arkasında devasa bir arşiv bıraktı. Bu proje, o arşivi kurtarmak ve erişilebilir kılmak için başlatıldı. Tamamen statik ve sunucusuz (GitHub Pages) çalışan sitemizde 6.121 anime ve 316.534 video linki bulunuyor. Animelerin isimleri, bölüm linkleri, fansub grupları ve çevirmen bilgileri de açık bir şekilde paylaşılmaktadır.**
+**turkanime.tv 19 Eylül 2026'da bir gece ansızın kapandı ve arkasında devasa bir arşiv bıraktı. Bu proje, o arşivi kurtarmak ve erişilebilir kılmak için başlatıldı. Tamamen statik ve sunucusuz (GitHub Pages) çalışan sitemizde 6.126 anime ve 316.527 video linki bulunuyor. Animelerin isimleri, bölüm linkleri, fansub grupları ve çevirmen bilgileri de açık bir şekilde paylaşılmaktadır.**
 
 [![Website](https://img.shields.io/website?url=https%3A%2F%2Fspiritkiller.github.io%2FTurkAnimeTV_Arsiv%2F&label=canlı%20site)](https://spiritkiller.github.io/TurkAnimeTV_Arsiv/)
-[![Anime](https://img.shields.io/badge/anime-6.121-green)](https://spiritkiller.github.io/TurkAnimeTV_Arsiv/)
-[![Video Linki](https://img.shields.io/badge/video%20linki-316.534-blue)](https://spiritkiller.github.io/TurkAnimeTV_Arsiv/)
+[![Anime](https://img.shields.io/badge/anime-6.126-green)](https://spiritkiller.github.io/TurkAnimeTV_Arsiv/)
+[![Video Linki](https://img.shields.io/badge/video%20linki-316.527-blue)](https://spiritkiller.github.io/TurkAnimeTV_Arsiv/)
 [![Son Güncelleme](https://img.shields.io/badge/son%20güncelleme-Aralık%202026-orange)](https://github.com/spiritkiller/TurkAnimeTV_Arsiv/commits/main)
 
 <!-- TODO: Ekran görüntüsü eklenecek -->
@@ -80,11 +80,11 @@ Tarayıcı
 
 | Kontrol | Sonuç |
 |---|---|
-| Toplam anime | 6.121 |
-| Toplam video linki | ~316.534 |
-| Toplam bölüm | 71.747 |
-| Gizlenen ölü link | 2.943 (1.150 cyberfile.me + 783 dood.watch + 352 vk + 323 ghbrisk + 81 sibnet + 71 google docs/drive + 57 byse + 48 mp4upload + 24 voe.sx + 19 turkanime.tv + 19 mega + 13 uqload + 3 videa) |
-| Son büyük temizlik | 6 Aralık 2026 |
+| Toplam anime | 6.126 |
+| Toplam video linki | ~316.527 |
+| Toplam bölüm | 71.790 |
+| Gizlenen ölü link | 2.993 (1.150 cyberfile.me + 783 dood.watch + 402 vk + 323 ghbrisk + 81 sibnet + 71 google docs/drive + 57 byse + 48 mp4upload + 24 voe.sx + 19 turkanime.tv + 19 mega + 13 uqload + 3 videa) |
+| Son büyük temizlik | 7 Aralık 2026 |
 | Aktif video kaynakları | Mail.ru (77K), OK.ru (36K), VK (22K), ANIZM, AITRVIP, GDRIVE, UQLOAD… (Sibnet artık son sıraya alındı — Türkiye'den erişilemez) |
 
 ---
